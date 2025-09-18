@@ -1,0 +1,92 @@
+//estilos base para cuando no esta definido un estilo especifico
+
+//reset css universal
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+//"volver a " para todas las paginas
+.volver a {
+  display: inline-block;
+  margin-top: 20px;
+  font-weight: bold;
+  color: $primary-color;
+  @include transition(color);
+
+  &:hover {
+    color: $highlight-color;
+    text-decoration: underline;
+  }
+}
+//estilo
+body {
+  font-family: $font-main;
+  background-color: $background-color;
+  color: #333;
+
+  main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+  }
+
+  h1 {
+    font-family: $font-title-2;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-align: center;
+    color: $secondary-color;
+    font-size: 2.5rem;
+    animation: fadeInDown 1s ease-in-out;
+
+    @media (max-width: $tablet) { font-size: 2rem; }
+    @media (max-width: $mobile) { font-size: 1.6rem; }
+  }
+
+  h2 {
+    font-family: $font-title;
+    color: rgb(204, 56, 11);
+    font-weight: 700;
+    font-size: 2rem;
+
+    @media (max-width: $tablet) { font-size: 1.5rem; } 
+    @media (max-width: $mobile) { font-size: 1.1rem; } 
+  }
+
+  h3 {
+    font-family: $font-main;
+    color: rgb(204, 56, 11);
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: underline;
+    font-size: 2rem;
+
+    @media (max-width: $tablet) { font-size: 1.5rem; }
+    @media (max-width: $mobile) { font-size: 1.1rem; }
+  }
+
+  p {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: justify;
+    text-indent: 2em;
+
+    @media (max-width: $tablet) { font-size: 15px; } 
+    @media (max-width: $mobile) { font-size: 14px; } 
+  }
+
+  a {
+    color: #0f0202;
+    text-decoration: none;
+    font-weight: bold;
+    @include transition(color);
+
+    &:hover {
+      color: $highlight-color;
+      text-decoration: underline;
+    }
+  }
+}
